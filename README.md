@@ -1,16 +1,35 @@
-## Hi there 👋
+Hi, I am Yashika Gautam! 👋
 
-<!--
-**yashikagautam24/yashikagautam24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+About Me
 
-Here are some ideas to get you started:
+- B.Tech CSE Student at K.R. Mangalam University, Gurugram.
+- Batch: 2026–2030.
+- Currently learning Python, Linux Shell Scripting, and Git/GitHub workflows.
+- Interested in Web Development and python.
+- Working on improving my programming and problem-solving skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Technical Skills
+
+Category| Technologies
+Languages| Python (Beginner), Bash / Shell Scripting
+Tools| Git, GitHub, VS Code, Linux Terminal, Postman
+Concepts| File Systems, Process Management, REST APIs, Markdown
+
+Featured Projects
+
+- Personal Portfolio Website
+   - Created using HTML and CSS.
+- BusBuddy
+  -created using figma 
+
+Currently Working On
+
+- Semester lab projects.
+- Python programming projects.
+- Improving problem-solving skills.
+
+Connect With Me
+
+- GitHub: https://github.com/yashikagautam24
+- LinkedIn: https://www.linkedin.com/in/yashika-9a195a416?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- Email: yashikagautam345@gmail.com
